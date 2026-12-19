@@ -1,0 +1,60 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv*/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local data and generated artifacts
+data/*
+!data/README.md
+!data/examples/
+!data/examples/**
+outputs/
+run_logs/
+tmp/
+working/
+runpod_stage_*/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.parquet
+*.pkl
+
+# Large local tables and exports
+*.csv
+*.feather
+*.zip
+*.tar
+*.gz
+*.log
+
+# Large generated figures, except the curated README illustration
+*.png
+!gproj_vs_grh.png
+
+# Local agent/editor configuration
+.claude/
+.qodo/
+
+# Keep small, intentional public examples if added later
+!examples/
+!examples/**
+
+# Secrets and machine-specific configuration
+.env
+*.pem
+*.key
+config.local.*
